@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Praktek ASTD</title>
+</head>
+<body>
+    <h2>Praktek ASTD</h2>
+    <script>
+        // Meminta input dari pengguna
+        let nama = prompt("Masukkan nama Anda:");
+        let umur = parseInt(prompt("Berapa umur Anda:"));
+        let status = prompt("Sudah menikah atau belum:");
+
+        // Menampilkan informasi dengan alert
+        alert("Nama saya: " + nama + "\nUmur saya: " + umur + "\nStatus: " + status);
+
+        // Mendefinisikan variabel hak_pilih
+        let hak_pilih = parseInt(prompt("Berapa hak pilih Anda (0 atau 1):"));
+
+        // Memeriksa hak pilih
+        if (hak_pilih >= 0 && hak_pilih <= 1) {
+            alert("Hak pilih Anda: " + hak_pilih);
+        } else {
+            alert("Hak pilih tidak valid!");
+        }
+    </script>
+</body>
+</html>
